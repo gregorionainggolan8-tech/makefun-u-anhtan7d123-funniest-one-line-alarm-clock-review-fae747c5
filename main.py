@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write a one-line alarm clock review to /output/entry.txt."""
+"""Write the one-line alarm clock review entry to entry.txt."""
 
 import os
 
@@ -10,6 +10,7 @@ LINE = (
 
 
 def main() -> None:
+    # The review must stay a single line within the character limit.
     assert 1 <= len(LINE) <= 140
     assert "\n" not in LINE
     try:
